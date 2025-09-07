@@ -1,0 +1,23 @@
+{
+  "name": "naver-cafe-video-extractor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://yourusername.github.io/naver-cafe-video-extractor",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "react-dom": "^19.1.1",
+    "react": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "gh-pages": "^6.1.1",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

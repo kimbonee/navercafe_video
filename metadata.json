@@ -1,0 +1,5 @@
+
+{
+  "name": "Naver Cafe Video Extractor",
+  "description": "A helper tool to extract video download URLs from the network response data of a Naver Cafe post. The user provides the JSON response from browser developer tools, and the app parses it to find direct video links."
+}
