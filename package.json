@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://yourusername.github.io/naver-cafe-video-extractor",
+  "homepage": "https://kimbonee.github.io/navercafe_video",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

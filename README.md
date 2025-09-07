@@ -14,7 +14,7 @@
 
 ## 🚀 온라인 사용
 
-[**지금 사용해보기**](https://yourusername.github.io/naver-cafe-video-extractor/)
+[**지금 사용해보기**](https://kimbonee.github.io/navercafe_video/)
 
 ## 📖 사용 방법
 
@@ -31,7 +31,7 @@
 
 1. 저장소 클론:
    ```bash
-   git clone https://github.com/yourusername/naver-cafe-video-extractor.git
+   git clone https://github.com/kimbonee/navercafe_video.git
    cd naver-cafe-video-extractor
    ```
 
